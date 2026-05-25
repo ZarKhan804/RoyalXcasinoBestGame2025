@@ -132,9 +132,12 @@ const RoyalXCasino = () => {
             </p>
 
             <div className="flex gap-4 mt-8">
-              <a className="bg-[#ffb300] text-black px-6 py-3 rounded-full">
-                Download Now
-              </a>
+              <a
+              href="https://royalx666.com"
+              className="bg-blue-600 px-4 py-2 rounded-full"
+            >
+              Download APK
+            </a>
 
               <button className="border border-[#ffb300] px-6 py-3 rounded-full">
                 Explore Games
@@ -236,8 +239,9 @@ const RoyalXCasino = () => {
             © 2026 Royal X Casino
           </p>
         </footer>
-
+ 
       </div>
+
     </>
   );
 };
